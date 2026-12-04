@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms gridx_reentrancy_blocked
+#print axioms gridx_underpaid_rejected
+#print axioms gridx_zero_owner_rejected
+#print axioms gridx_mint_preserves_cap
+#print axioms gridx_mint_conserves_supply_diff
+end LeanVerify
